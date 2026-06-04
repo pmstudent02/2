@@ -1,7 +1,7 @@
 openapi: 3.0.0
 info:
   title: SafeStar Service API
-  version: 1.0.0
+  version: 1.0.XX
   description: >-
     This collection contains the SafeStar Service API requests used to manage
     safety profiles, run safety scans, and generate diagnostics reports.
@@ -652,7 +652,7 @@ paths:
                     type: VehicleSafetyScan
                     completed: true
                     durationMs: 4823
-                    apiVersion: v2.4.1
+                    apiVersion: v2.4.2
                   vehicle:
                     id: 1     
                     vin: 1HGCM82633A004352
